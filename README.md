@@ -1,7 +1,9 @@
 To start the program, it is necessary to install ollama before running the program.
 
-
-
+To install requirements:
+```
+pip -r install requirements.txt
+ ```
 
 Running on windows:
 ```
